@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Gamen GM300 - Mouse gaming presisi tinggi dengan desain ergonomis, sensor optik 7200 DPI, dan RGB 16.8 juta warna. Dominasi setiap pertandingan.">
+    <title>Gamen GM300 | Precision Gaming Mouse - Dominasi Arena</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Cursor Trail -->
+    <div class="cursor-trail" id="cursorTrail"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-icon">◆</span>
+                <span class="logo-text">GAMEN</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#features">Fitur</a></li>
+                <li><a href="#specs">Spesifikasi</a></li>
+                <li><a href="#gallery">Galeri</a></li>
+                <li><a href="#reviews">Review</a></li>
+            </ul>
+            <a href="#cta" class="nav-cta">Beli Sekarang</a>
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg-effects">
+            <div class="particle" style="--x: 10%; --y: 20%; --delay: 0s; --duration: 6s;"></div>
+            <div class="particle" style="--x: 80%; --y: 30%; --delay: 1s; --duration: 8s;"></div>
+            <div class="particle" style="--x: 50%; --y: 70%; --delay: 2s; --duration: 7s;"></div>
+            <div class="particle" style="--x: 20%; --y: 80%; --delay: 0.5s; --duration: 9s;"></div>
+            <div class="particle" style="--x: 90%; --y: 60%; --delay: 3s; --duration: 5s;"></div>
+            <div class="particle" style="--x: 35%; --y: 15%; --delay: 1.5s; --duration: 6.5s;"></div>
+            <div class="particle" style="--x: 65%; --y: 85%; --delay: 2.5s; --duration: 7.5s;"></div>
+            <div class="particle" style="--x: 75%; --y: 10%; --delay: 0.8s; --duration: 8.5s;"></div>
+            <div class="hex-grid"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <div class="hero-badge">
+                    <span class="badge-dot"></span>
+                    NEW RELEASE 2026
+                </div>
+                <h1 class="hero-title">
+                    <span class="title-line">GAMEN</span>
+                    <span class="title-line title-accent">GM<span class="title-glow">300</span></span>
+                </h1>
+                <p class="hero-subtitle">PRECISION REDEFINED</p>
+                <p class="hero-desc">Mouse gaming dengan sensor optik <strong>7200 DPI</strong>, desain ergonomis premium, dan pencahayaan <strong>RGB 16.8 juta warna</strong>. Direkayasa untuk para juara.</p>
+                <div class="hero-actions">
+                    <a href="#cta" class="btn btn-primary" id="heroBuyBtn">
+                        <span class="btn-content">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+                            Beli Sekarang
+                        </span>
+                        <span class="btn-glow"></span>
+                    </a>
+                    <a href="#features" class="btn btn-secondary" id="heroLearnBtn">
+                        <span class="btn-content">Pelajari Lebih Lanjut</span>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg>
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-value" data-count="7200">0</span>
+                        <span class="stat-label">MAX DPI</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-value" data-count="6">0</span>
+                        <span class="stat-label">TOMBOL</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-value special">RGB</span>
+                        <span class="stat-label">16.8M WARNA</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-img-wrapper">
+                    <div class="hero-img-glow"></div>
+                    <img src="images/hero.png" alt="Gamen GM300 Gaming Mouse" class="hero-img" id="heroImg">
+                    <div class="hero-img-ring ring-1"></div>
+                    <div class="hero-img-ring ring-2"></div>
+                    <div class="hero-img-ring ring-3"></div>
+                </div>
+                <div class="floating-tag tag-dpi">
+                    <span class="tag-icon">⚡</span>
+                    <span>7200 DPI</span>
+                </div>
+                <div class="floating-tag tag-rgb">
+                    <span class="tag-icon">🎨</span>
+                    <span>RGB Pro</span>
+                </div>
+                <div class="floating-tag tag-ergo">
+                    <span class="tag-icon">✋</span>
+                    <span>Ergonomis</span>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll untuk explore</span>
+            <div class="scroll-arrow">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag">FITUR UNGGULAN</span>
+                <h2 class="section-title">Dirancang Untuk <span class="gradient-text">Kemenangan</span></h2>
+                <p class="section-desc">Setiap detail dari GM300 direkayasa dengan presisi untuk memberikanmu keunggulan kompetitif di setiap pertandingan.</p>
+            </div>
+            <div class="features-grid">
+                <!-- Feature 1: Ergonomic -->
+                <div class="feature-card feature-large" id="featureErgonomic">
+                    <div class="feature-image-wrap">
+                        <img src="images/ergonomic.png" alt="Desain Ergonomis GM300" class="feature-img">
+                        <div class="feature-img-overlay"></div>
+                    </div>
+                    <div class="feature-body">
+                        <div class="feature-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 11V6a2 2 0 00-2-2h-1a2 2 0 00-2 2v0M14 10V4.5a2 2 0 00-2-2v0a2 2 0 00-2 2V10M10 10.5V6a2 2 0 00-2-2v0a2 2 0 00-2 2v8"/><path d="M18 8a2 2 0 012 2v2.6a8 8 0 01-1.7 4.9l-.5.7a2 2 0 01-1.6.8H11a4 4 0 01-4-4v-2"/></svg>
+                        </div>
+                        <h3 class="feature-title">Desain Ergonomis Premium</h3>
+                        <p class="feature-desc">Kontur yang mengikuti bentuk alami tangan dengan bahan soft-touch anti-slip. Marathon gaming 12 jam? No problem. Tanganmu tetap nyaman dan bebas fatigue.</p>
+                        <ul class="feature-list">
+                            <li>Lekukan natural untuk semua grip style</li>
+                            <li>Bahan soft-touch premium anti keringat</li>
+                            <li>Berat optimal 85g - ringan tapi solid</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Feature 2: Sensor -->
+                <div class="feature-card" id="featureSensor">
+                    <div class="feature-body">
+                        <div class="feature-icon icon-blue">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg>
+                        </div>
+                        <h3 class="feature-title">Sensor Optik Presisi</h3>
+                        <p class="feature-desc">Sensor optik hingga 7200 DPI dengan tracking rate 125Hz. Setiap gerakan tangan tertranslasi sempurna ke layar tanpa delay.</p>
+                        <div class="feature-meter">
+                            <div class="meter-bar">
+                                <div class="meter-fill" style="--width: 95%"></div>
+                            </div>
+                            <span class="meter-label">Akurasi 99.8%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Feature 3: RGB -->
+                <div class="feature-card" id="featureRgb">
+                    <div class="feature-body">
+                        <div class="feature-icon icon-rainbow">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                        </div>
+                        <h3 class="feature-title">RGB 16.8 Juta Warna</h3>
+                        <p class="feature-desc">Pencahayaan RGB dengan 16.8 juta pilihan warna dan beragam efek dinamis. Sesuaikan setup gaming-mu dengan gaya unikmu.</p>
+                        <div class="rgb-preview">
+                            <span class="rgb-dot" style="--color: #ff3366"></span>
+                            <span class="rgb-dot" style="--color: #33ff99"></span>
+                            <span class="rgb-dot" style="--color: #3366ff"></span>
+                            <span class="rgb-dot" style="--color: #ff9933"></span>
+                            <span class="rgb-dot" style="--color: #cc33ff"></span>
+                            <span class="rgb-dot" style="--color: #33ffff"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Feature 4: Buttons -->
+                <div class="feature-card" id="featureButtons">
+                    <div class="feature-body">
+                        <div class="feature-icon icon-green">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M12 4v16M2 12h20"/></svg>
+                        </div>
+                        <h3 class="feature-title">6 Tombol Programmable</h3>
+                        <p class="feature-desc">Enam tombol yang bisa dikustomisasi sesuai kebutuhan game-mu. Macro, shortcut, atau combo — semua dalam genggaman.</p>
+                        <div class="feature-badge-row">
+                            <span class="mini-badge">Macro Ready</span>
+                            <span class="mini-badge">Plug & Play</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Feature 5: Cable -->
+                <div class="feature-card" id="featureCable">
+                    <div class="feature-body">
+                        <div class="feature-icon icon-amber">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+                        </div>
+                        <h3 class="feature-title">Kabel Nylon Braided</h3>
+                        <p class="feature-desc">Kabel nylon braided 1.5m anti kusut dengan konektor USB gold-plated. Koneksi stabil dan tahan lama untuk sesi gaming intens.</p>
+                        <div class="feature-badge-row">
+                            <span class="mini-badge">Anti Kusut</span>
+                            <span class="mini-badge">Gold Plated</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Specs Showcase -->
+    <section class="specs-showcase" id="specs">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag">SPESIFIKASI TEKNIS</span>
+                <h2 class="section-title">Angka Tidak <span class="gradient-text">Berbohong</span></h2>
+                <p class="section-desc">Di balik desain yang memukau, tersimpan performa yang tidak main-main.</p>
+            </div>
+            <div class="specs-wrapper">
+                <div class="specs-image-col">
+                    <img src="images/sensor.png" alt="Gamen GM300 Sensor Detail" class="specs-main-img">
+                    <div class="specs-img-glow"></div>
+                </div>
+                <div class="specs-details-col">
+                    <div class="spec-row">
+                        <div class="spec-icon-wrap"><span>🎯</span></div>
+                        <div class="spec-info">
+                            <span class="spec-label">Sensor</span>
+                            <span class="spec-value">Optical Sensor</span>
+                        </div>
+                    </div>
+                    <div class="spec-row">
+                        <div class="spec-icon-wrap"><span>⚡</span></div>
+                        <div class="spec-info">
+                            <span class="spec-label">DPI Range</span>
+                            <span class="spec-value">800 / 1600 / 2400 / 3200 / 7200</span>
+                        </div>
+                    </div>
+                    <div class="spec-row">
+                        <div class="spec-icon-wrap"><span>🔘</span></div>
+                        <div class="spec-info">
+                            <span class="spec-label">Jumlah Tombol</span>
+                            <span class="spec-value">6 Tombol Programmable</span>
+                        </div>
+                    </div>
+                    <div class="spec-row">
+                        <div class="spec-icon-wrap"><span>📏</span></div>
+                        <div class="spec-info">
+                            <span class="spec-label">Dimensi</span>
+                            <span class="spec-value">128 x 68 x 38 mm</span>
+                        </div>
+                    </div>
+                    <div class="spec-row">
+                        <div class="spec-icon-wrap"><span>⚖️</span></div>
+                        <div class="spec-info">
+                            <span class="spec-label">Berat</span>
+                            <span class="spec-value">~85 gram</span>
+                        </div>
+                    </div>
+                    <div class="spec-row">
+                        <div class="spec-icon-wrap"><span>🔌</span></div>
+                        <div class="spec-info">
+                            <span class="spec-label">Koneksi</span>
+                            <span class="spec-value">USB Wired (Gold Plated)</span>
+                        </div>
+                    </div>
+                    <div class="spec-row">
+                        <div class="spec-icon-wrap"><span>📐</span></div>
+                        <div class="spec-info">
+                            <span class="spec-label">Panjang Kabel</span>
+                            <span class="spec-value">1.5 meter (Nylon Braided)</span>
+                        </div>
+                    </div>
+                    <div class="spec-row">
+                        <div class="spec-icon-wrap"><span>💡</span></div>
+                        <div class="spec-info">
+                            <span class="spec-label">Pencahayaan</span>
+                            <span class="spec-value">RGB 16.8 Juta Warna</span>
+                        </div>
+                    </div>
+                    <div class="spec-row">
+                        <div class="spec-icon-wrap"><span>🖥️</span></div>
+                        <div class="spec-info">
+                            <span class="spec-label">Kompatibilitas</span>
+                            <span class="spec-value">Windows / Mac / Linux</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- RGB Gallery -->
+    <section class="gallery" id="gallery">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag">GALERI PRODUK</span>
+                <h2 class="section-title">Cahaya yang <span class="gradient-text">Menghipnotis</span></h2>
+                <p class="section-desc">Ekspresikan kepribadianmu melalui pencahayaan RGB yang powerful dan bisa disesuaikan.</p>
+            </div>
+            <div class="gallery-showcase">
+                <div class="gallery-main">
+                    <img src="images/rgb.png" alt="Gamen GM300 RGB Lighting" class="gallery-main-img" id="galleryMainImg">
+                    <div class="gallery-main-overlay">
+                        <span class="gallery-caption">RGB 16.8 Juta Warna — Infinity Spectrum Mode</span>
+                    </div>
+                </div>
+                <div class="gallery-thumbs">
+                    <div class="gallery-thumb active" data-img="images/hero.png" data-caption="GM300 — Desain Premium Dari Segala Sudut">
+                        <img src="images/hero.png" alt="GM300 Overview">
+                    </div>
+                    <div class="gallery-thumb" data-img="images/ergonomic.png" data-caption="Ergonomic Grip — Nyaman Seharian">
+                        <img src="images/ergonomic.png" alt="GM300 Ergonomic">
+                    </div>
+                    <div class="gallery-thumb" data-img="images/rgb.png" data-caption="RGB 16.8 Juta Warna — Infinity Spectrum Mode">
+                        <img src="images/rgb.png" alt="GM300 RGB">
+                    </div>
+                    <div class="gallery-thumb" data-img="images/sensor.png" data-caption="Sensor Optik Presisi Tinggi — Zero Delay">
+                        <img src="images/sensor.png" alt="GM300 Sensor">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="reviews" id="reviews">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag">REVIEW GAMER</span>
+                <h2 class="section-title">Kata Mereka yang <span class="gradient-text">Sudah Pakai</span></h2>
+            </div>
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"Mouse paling worth it di harga segini. Sensor-nya responsif banget, cocok buat main Valorant. Grip-nya juga enak, bisa main berjam-jam tanpa pegal."</p>
+                    <div class="review-author">
+                        <div class="review-avatar">RZ</div>
+                        <div class="review-info">
+                            <span class="review-name">RizkyGG</span>
+                            <span class="review-rank">Immortal — Valorant</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"RGB-nya keren parah, setup gue jadi makin aesthetic. Build quality-nya juga solid, kabel nylon braided-nya anti ribet. Highly recommended!"</p>
+                    <div class="review-author">
+                        <div class="review-avatar">AK</div>
+                        <div class="review-info">
+                            <span class="review-name">AkiraSetup</span>
+                            <span class="review-rank">Content Creator</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"Udah coba banyak mouse di range harga ini, GM300 juaranya. DPI switch-nya gampang, langsung kerasa bedanya pas lagi sniper duel. GG banget!"</p>
+                    <div class="review-author">
+                        <div class="review-avatar">DN</div>
+                        <div class="review-info">
+                            <span class="review-name">DenaNub</span>
+                            <span class="review-rank">Global Elite — CS2</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section" id="cta">
+        <div class="cta-bg-effects">
+            <div class="cta-orb orb-1"></div>
+            <div class="cta-orb orb-2"></div>
+            <div class="cta-orb orb-3"></div>
+        </div>
+        <div class="section-container">
+            <div class="cta-content">
+                <span class="section-tag">READY TO DOMINATE?</span>
+                <h2 class="cta-title">Saatnya <span class="gradient-text">Upgrade</span> Senjatamu</h2>
+                <p class="cta-desc">Dapatkan Gamen GM300 sekarang dan rasakan perbedaannya di setiap klik. Gratis ongkir untuk pembelian hari ini!</p>
+                <div class="cta-price-row">
+                    <div class="cta-price">
+                        <span class="price-old">Rp 199.000</span>
+                        <span class="price-current">Rp 149.000</span>
+                    </div>
+                    <span class="cta-discount">HEMAT 25%</span>
+                </div>
+                <div class="cta-actions">
+                    <a href="#" class="btn btn-primary btn-large" id="ctaBuyBtn">
+                        <span class="btn-content">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+                            Beli Sekarang — Rp 149.000
+                        </span>
+                        <span class="btn-glow"></span>
+                    </a>
+                    <a href="#" class="btn btn-ghost" id="ctaShopeeBtn">
+                        <span class="btn-content">Lihat di Tokopedia</span>
+                    </a>
+                </div>
+                <div class="cta-trust">
+                    <div class="trust-item">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                        <span>Garansi Resmi 1 Tahun</span>
+                    </div>
+                    <div class="trust-item">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+                        <span>Gratis Ongkir Hari Ini</span>
+                    </div>
+                    <div class="trust-item">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                        <span>Produk 100% Original</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="section-container">
+            <div class="footer-main">
+                <div class="footer-brand">
+                    <a href="#" class="nav-logo">
+                        <span class="logo-icon">◆</span>
+                        <span class="logo-text">GAMEN</span>
+                    </a>
+                    <p class="footer-tagline">Level Up Your Game</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-col">
+                        <h4>Produk</h4>
+                        <a href="#">Mouse Gaming</a>
+                        <a href="#">Keyboard Gaming</a>
+                        <a href="#">Headset Gaming</a>
+                        <a href="#">Aksesoris</a>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Support</h4>
+                        <a href="#">FAQ</a>
+                        <a href="#">Garansi</a>
+                        <a href="#">Hubungi Kami</a>
+                        <a href="#">Service Center</a>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Komunitas</h4>
+                        <a href="#">Instagram</a>
+                        <a href="#">TikTok</a>
+                        <a href="#">YouTube</a>
+                        <a href="#">Discord</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>&copy; 2026 Gamen Indonesia. All rights reserved.</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
